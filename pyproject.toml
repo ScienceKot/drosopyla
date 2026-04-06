@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drosopyla"
+version = "1.0.0"
+description = "drosopyla is a package implementing the building blocks for implementing the biological sequence analysis, from motif search to peptide sequencing from a Mass Spectre."
+readme = "README.md"
+authors = [{ name = "Vasile Păpăluță", email = "papalutavasile0@gmail.com" }]
+license = { text = "MIT" }
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+]
+
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/ScienceKot/drosopyla"
